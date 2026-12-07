@@ -74,7 +74,7 @@ hardhat.config.js              — Hardhat, Solidity 0.8.24
 
 ## 📬 Contact
 
-Find us here: 💻 GitHub — [khjbirjand](https://github.com/khjbirjand) (CAW community) · [HamedAsoodeh](https://github.com/HamedAsoodeh)
+Find us here: 💻 GitHub — [khjbirjand](https://github.com/khjbirjand) (CAW community).
 
 ## 📄 License
 
