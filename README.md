@@ -6,7 +6,7 @@
 
 ## 🔍 Audit
 
-We ran **Slither 0.11.6** (Trail of Bits' free static-analysis tool) on `contracts/CawBounty.sol` with **solc 0.8.24**: **4 findings, all INFO level — 0 HIGH, 0 MEDIUM**. The only detector type is `timestamp` — the deadline comparisons in `createTask`, `submitWork`, `approveSubmission` and `reclaimAfterDeadline`, which are by design (deadlines last days, so a shift of seconds cannot change any outcome). Full output and the audit-prep package: [AUDIT-PREP.md](../audit-free/AUDIT-PREP.md) · [slither-report.txt](../audit-free/slither-report.txt).
+We ran **Slither 0.11.6** (Trail of Bits' free static-analysis tool) on `contracts/CawBounty.sol` with **solc 0.8.24**: **4 findings, all INFO level — 0 HIGH, 0 MEDIUM**. The only detector type is `timestamp` — the deadline comparisons in `createTask`, `submitWork`, `approveSubmission` and `reclaimAfterDeadline`, which are by design (deadlines last days, so a shift of seconds cannot change any outcome). Full output and the audit-prep package: [AUDIT-PREP.md](audit/AUDIT-PREP.md) · [slither-report.txt](audit/slither-report.txt).
 
 ⚠️ *This is a machine check, not a human audit — nothing here may be presented as audited.*
 
